@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Visit — Kora, Shahpur Jat</title>
+<meta name="description" content="The Kora studio in Shahpur Jat: hours, directions, and how to book a fitting.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;1,6..72,300&family=Work+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<div class="concept-strip">
+  <div class="wrap">
+    <span>Concept demo &mdash; Kora is a fictional clothing label, not a working studio.</span>
+    <a href="https://jdstudios-pages.github.io/" target="_blank" rel="noopener">Built by JD Studios &#8599;</a>
+  </div>
+</div>
+
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="index.html">Kora</a>
+    <nav class="nav" aria-label="Main">
+      <a href="collection.html">Collection</a>
+      <a href="atelier.html">Atelier</a>
+      <a href="index.html">Studio</a>
+      <a href="visit.html" aria-current="page">Visit</a>
+    </nav>
+    <div class="head-cta">
+      <a class="btn btn--solid" href="visit.html#book">Book a fitting</a>
+      <button class="burger" aria-label="Menu" aria-expanded="false" data-burger><i></i><i></i><i></i></button>
+    </div>
+  </div>
+</header>
+
+<div class="scrim" data-scrim></div>
+<aside class="drawer" data-drawer data-open="false" aria-hidden="true">
+  <div class="drawer-top">
+    <span class="mono" style="letter-spacing:.3em">KORA</span>
+    <button class="drawer-close" data-close aria-label="Close menu">&#10005;</button>
+  </div>
+  <nav aria-label="Mobile">
+    <a href="collection.html">Collection</a>
+    <a href="atelier.html">Atelier</a>
+    <a href="index.html">Studio</a>
+    <a href="visit.html">Visit</a>
+    <a href="visit.html#book">Book a fitting</a>
+  </nav>
+  <div class="drawer-foot">34 Shahpur Jat<br>New Delhi 110049</div>
+</aside>
+
+<section class="page-head">
+  <div class="wrap">
+    <p class="crumb"><a href="index.html">Studio</a> / Visit</p>
+    <h1 class="h1" style="font-size:clamp(2.3rem,6vw,4.6rem)">Second floor,<br>Shahpur Jat.</h1>
+    <p class="lede" style="margin-top:20px">The studio is a small room above a pottery, at the far end of the village from the main road. Ring the bell twice; the first one is broken.</p>
+  </div>
+</section>
+
+<section class="sect sect--tight">
+  <div class="wrap split">
+    <div data-reveal>
+      <p class="eyebrow">Hours</p>
+      <h2 class="h2" style="margin-top:16px">When we<br>are here.</h2>
+      <table class="hours" style="margin-top:20px">
+        <tr data-day="2"><td>Tuesday &ndash; Friday</td><td>11 am &ndash; 7 pm</td></tr>
+        <tr data-day="6"><td>Saturday</td><td>11 am &ndash; 6 pm</td></tr>
+        <tr data-day="0"><td>Sunday</td><td>By appointment</td></tr>
+        <tr data-day="1"><td>Monday</td><td>Closed</td></tr>
+      </table>
+      <p class="mono muted" style="margin-top:14px;display:flex;align-items:center;gap:.6em"><span class="mono">Right now</span><span data-open-line>Open today</span></p>
+      <div class="map" style="margin-top:26px;border:1px solid var(--line);padding:22px;background:var(--paper)">
+        <p class="eyebrow">The address</p>
+        <p style="margin-top:10px">Kora<br>2nd floor, 34 Shahpur Jat<br>New Delhi 110049</p>
+        <p class="form-note" style="margin-top:12px">Hauz Khas metro, gate 3, then a ten-minute walk or a short auto to the village gate. The pottery is on the corner; we are above it.</p>
+        <a class="link" href="https://www.google.com/maps/search/?api=1&amp;query=Shahpur+Jat+New+Delhi" target="_blank" rel="noopener" style="margin-top:14px;display:inline-block">Open in maps &#8599;</a>
+      </div>
+    </div>
+    <div data-reveal id="book">
+      <p class="eyebrow">A fitting</p>
+      <h2 class="h2" style="margin-top:16px">Twenty minutes,<br>no obligation.</h2>
+      <p class="body" style="margin-top:16px">Tell us what you are looking for and when you can come. If you are not in Delhi, say so and we will arrange measurements by call with a garment you already own.</p>
+      <form class="form" data-fit-form novalidate>
+        <div class="field"><label for="k-name">Your name</label><input id="k-name" name="name" type="text" autocomplete="name" required></div>
+        <div class="field"><label for="k-contact">Email or phone</label><input id="k-contact" name="contact" type="text" required></div>
+        <div class="field"><label for="k-piece">What you are interested in</label>
+          <select id="k-piece" name="piece">
+            <option>The co-ord</option>
+            <option>The long dress</option>
+            <option>The shirt</option>
+            <option>The wrap</option>
+            <option>Not sure yet &mdash; I would like to see the cloth</option>
+          </select>
+        </div>
+        <div class="field"><label for="k-when">Day and time that suits you</label><input id="k-when" name="when" type="text" placeholder="e.g. Friday afternoon, or Saturday morning"></div>
+        <div class="field"><label for="k-note">Anything we should know</label><textarea id="k-note" name="note" rows="3"></textarea></div>
+        <button class="btn btn--solid" type="submit">Request a fitting</button>
+        <p class="form-note">Concept demo: this form does not send anywhere.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<section class="sect sect--paper">
+  <div class="wrap split">
+    <div data-reveal>
+      <p class="eyebrow">Before you come</p>
+      <h2 class="h2" style="margin-top:16px">Four answers.</h2>
+    </div>
+    <div data-reveal>
+      <div class="faq" style="margin-top:0">
+        <details>
+          <summary>Do I need an appointment to look at the clothes?</summary>
+          <p>Yes, because the room holds four people comfortably. A look-only visit is twenty minutes and there is no expectation that you buy anything. Saturdays fill up first.</p>
+        </details>
+        <details>
+          <summary>Can I bring a piece back for alteration?</summary>
+          <p>Free for a year from purchase, then charged at cost. We keep your measurements and your pattern, so a repair is usually a single visit.</p>
+        </details>
+        <details>
+          <summary>Do you ship outside Delhi?</summary>
+          <p>Anywhere in India, in cloth rather than plastic, at actual courier cost. For measurements, we send a short form and ask for one garment that already fits well.</p>
+        </details>
+        <details>
+          <summary>Is the cloth pre-shrunk?</summary>
+          <p>No. Handwoven cotton shrinks about two per cent on the first cold wash, and we cut for it. Silk-cotton shrinks less. Wash the first time on its own, cold, no detergent.</p>
+        </details>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="wordmark">Kora</div>
+        <p style="margin-top:16px;font-size:.9rem;max-width:32ch;color:var(--muted)">Handwoven cotton and silk-cotton, cut to measure in a single room in Shahpur Jat. Twelve pieces a week.</p>
+      </div>
+      <div>
+        <h4>Pages</h4>
+        <ul>
+          <li><a href="collection.html">Collection</a></li>
+          <li><a href="atelier.html">Atelier</a></li>
+          <li><a href="index.html">Studio</a></li>
+          <li><a href="visit.html">Visit</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Studio</h4>
+        <ul>
+          <li>2nd floor, 34 Shahpur Jat</li>
+          <li>New Delhi 110049</li>
+          <li>Tue &ndash; Sat, by appointment</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-base">
+      <span>&copy; 2026 Kora</span>
+      <span>Site by <a href="https://jdstudios-pages.github.io/" target="_blank" rel="noopener" style="border-bottom:1px solid var(--line)">JD Studios</a></span>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/main.js"></script>
+</body>
+</html>
